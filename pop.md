@@ -1,4 +1,3 @@
-
 ***
 
 ### loading
@@ -68,7 +67,6 @@
     </tr>
 </table>
 `wx.confirm("confirm");`
-***
 
 ### pop
    * @param   {String}    弹出内容
@@ -98,6 +96,8 @@
        <td>Width  设置宽度（默认：490px）</td>
     </tr>
 </table>
+`wx.pop("pop");`
+***
 
 通用配置选项
 <table>
