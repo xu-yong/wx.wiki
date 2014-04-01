@@ -1,3 +1,4 @@
+# 管道节流
 用于mouseover等调用频繁的优化处理
 ***
    * @param   {Function}  真正用于执行的方法
