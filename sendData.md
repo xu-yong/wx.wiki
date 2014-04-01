@@ -2,7 +2,11 @@
 ***
 
 > 使用节流方法避免双击等重复提交
+
 > 当返回数据中的status为5时自动弹出alert框
+
+***
+
    * @param   {String}   发送地址
    * @param   {Object}   配置选项，如果为字符串则当做发送参数
    * @param   {Function} 请求返回后的回调方法
