@@ -5,7 +5,6 @@
 
 > 当返回数据中的status为5时自动弹出alert框
 
-***
 
    * @param   {String}   发送地址
    * @param   {Object}   配置选项，如果为字符串则当做发送参数
@@ -22,7 +21,7 @@
     <tr>
         <td>dontCheck</td>
         <td>boolean </td>
-        <td>true</td>
+        <td>false</td>
         <td>禁用节流方法</td>
     </tr>
     <tr>
