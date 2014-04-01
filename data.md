@@ -6,5 +6,5 @@
    * @param   {Function}  通过回调方法获取值
 
 `wx.data("aa",1,function(isSucc){if(isSucc)alert("添加成功")});`<br>
-` wx.data("aa",function(value){});//获取aa值`
+` wx.data("aa",function(value){});//获取aa值`<br>
  `wx.data("aa",-1);//删除aa值`
