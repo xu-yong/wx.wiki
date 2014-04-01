@@ -69,4 +69,4 @@
 </table>
 
 ***
-`wx.sendData("http://getData/getData","a=1&b=2",function(data){});}}}`
+`wx.sendData("http://getData/getData","a=1&b=2",function(data){});`
