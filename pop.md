@@ -93,7 +93,7 @@
     <tr>
        <td>opts</td>
        <td>可选参数</td>
-       <td>Width  设置宽度（默认：490px）</td>
+       <td>width  设置宽度（默认：490px）</td>
     </tr>
 </table>
 `wx.pop("pop");`
