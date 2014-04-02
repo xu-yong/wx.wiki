@@ -6,5 +6,7 @@
    * @return  {Function}  节流方法
 
 
-`var t = wx.throttle(function(){getUrl="";},3000);`<br>
-`t();//3秒后将getUrl设置为空`
+```
+var t = wx.throttle(function(){getUrl="";},3000);
+t();//3秒后将getUrl设置为空
+```
