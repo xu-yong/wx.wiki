@@ -57,9 +57,14 @@
 </td>
     </tr>
     <tr>
-       <td>wx-upload-type</td>
+       <td>wx-upload-assign</td>
+       <td>根据指定值赋值</td>
        <td></td>
-       <td></td>
-       <td></td>
+       <td>
+           例如，有个name为avatar的input元素
+            `<input name="avatar"/>`<br>
+            服务返回的数据`{imgUrl:"http://imgurl"}`<br>
+            wx-upload-assign="avatar=imgUrl";//将imgUrl付值于name为avatar的input元素,如果无此元素则创建一个新的`
+        </td>
     </tr>
 </table>
