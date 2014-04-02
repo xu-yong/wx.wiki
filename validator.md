@@ -46,7 +46,7 @@ back：返回上一页
 
 <table>
     <tr>
-       <td>Submit按钮相关</td>
+       <td>Submit按钮</td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
@@ -62,5 +62,29 @@ back：返回上一页
        <td>在所有验证通过后弹出此属性的confirm框，点确定后继续提交表单</td>
        <td></td>
        <td>可选</td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+       <td>Input、Textare、select通用属性</td>
+       <td>描述</td>
+       <td>默认</td>
+       <td>备注</td>
+    </tr>
+    <tr>
+       <td>wx-validator-notip</td>
+       <td>需要验证又不想有提示</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td>wx-validator-show-type</td>
+       <td>显示方式，值为pop时弹出显示注意：仅支持行内错误提示方式</td>
+       <td>normal</td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td style="color:red">注意：仅支持行内错误提示方式</td>
     </tr>
 </table>
