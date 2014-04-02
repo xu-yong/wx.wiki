@@ -2,10 +2,13 @@
 支持三种上传方式，html5、flash和iframe
 
 ***
-将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
-其中检测类型和大小不支持传统方式。<br>
-`<input name="avatar" type="file">`<br>
-检测到window下avatar_before方法，则在提交前调用此方法，传入此input的设置选项和当前input
+1、将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
+2、其中检测类型和大小不支持传统方式。<br>
+3、此空间采用AOP方式编写，共提供三个可调用的全局方法
+ `<input name="avatar" type="file">`<br>
+若定义avatar_before，则在提交前调用此方法，传入此input的设置选项和当前input，必须return一个true值，否则不予发送请求<br>
+若定义avatar，则在提交成功后调用，传入返回数据<br>
+若定义avatar_progress，则传入发送进度，仅支持html5和flash方式
 <table>
     <tr>
        <td width="150px">属性名</td>
