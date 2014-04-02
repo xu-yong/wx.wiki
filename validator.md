@@ -170,7 +170,7 @@ back：返回上一页
        <td>可选</td>
     </tr>
     <tr>
-       <td colspan="4">错误提示
+       <td colspan="4">
 1、 在页面任何位置加入id为wx-validator-选项name属性-error 的元素，例如：&lt;span id=” wx-validator-city- error”&gt;请选择城市 &lt;/span&gt;<br>
 2、在元素中写错误信息，属性名为：wx-validator选项name属性- error 例如：wx-validator- city - error =” 请选择城市”
 </td>
