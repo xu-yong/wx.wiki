@@ -3,7 +3,9 @@
    * @name    deferred
    * @return  {Object}  Promise对象
 
-`wx.deferred().then(function(next){
-next();
+```
+wx.deferred().then(function(next){
+  next();//执行下一个
 }).then(function(next){
-});`
+});
+```
