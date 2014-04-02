@@ -4,7 +4,7 @@
 ***
 1、将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
 2、其中检测类型和大小不支持传统方式。<br>
-3、此空间采用AOP方式编写，共提供三个可调用的全局方法<br>
+3、此控件采用AOP方式编写，共提供三个可调用的全局方法<br>
  `<input name="avatar" type="file">`<br>
 若定义avatar_before，则在提交前调用此方法，传入此input的设置选项和当前input，必须return一个true值，否则不予发送请求<br>
 若定义avatar，则在提交成功后调用，传入返回数据<br>
@@ -25,13 +25,13 @@
     <tr>
        <td>wx-upload-type</td>
        <td>指定上传文件类型</td>
-       <td></td>
+       <td>不限</td>
        <td>以|线隔开<br>不支持IE9以下浏览器，如需检查请添加flash属性</td>
     </tr>
     <tr>
        <td>wx-upload-size</td>
        <td>文件大小</td>
-       <td></td>
+       <td>不限</td>
        <td>以兆为单位<br>不支持IE9以下浏览器，如需检查请添加flash属性</td>
     </tr>
     <tr>
