@@ -10,4 +10,56 @@
        <td>默认</td>
        <td>备注</td>
     </tr>
+    <tr>
+       <td>wx-upload</td>
+       <td>表示当前元素由wx.upload处理上传操作</td>
+       <td></td>
+       <td>值为上传地址，也可以写在config.js里</td>
+    </tr>
+    <tr>
+       <td>wx-upload-type</td>
+       <td>指定上传文件类型</td>
+       <td></td>
+       <td>以|线隔开<br>不支持IE9以下浏览器，如需检查请添加flash属性</td>
+    </tr>
+    <tr>
+       <td>wx-upload-size</td>
+       <td>文件大小</td>
+       <td></td>
+       <td>以兆为单位<br>不支持IE9以下浏览器，如需检查请添加flash属性</td>
+    </tr>
+    <tr>
+       <td>wx-upload-param</td>
+       <td>发送参数，将以post形式发送</td>
+       <td></td>
+       <td>形式例如：a=1&b=2</td>
+    </tr>
+    <tr>
+       <td>wx-upload-mult</td>
+       <td>多文件上传</td>
+       <td></td>
+       <td>不支持IE9以下浏览器，如需检查请添加flash属性</td>
+    </tr>
+    <tr>
+       <td>wx-upload-load</td>
+       <td>在提交前显示弹出load框</td>
+       <td>false</td>
+       <td></td>
+    </tr>
+    <tr>
+       <td>wx-upload-set</td>
+       <td>根据指定值显示</td>
+       <td></td>
+       <td>例如，有个id为avatar的img元素
+            `<img id="avatar"/>`<br>
+            服务返回的数据`{imgUrl:"http://imgurl"}`<br>
+            `wx-upload-set="avatar=imgUrl";//将imgUrl付值于id为avatar的img`
+</td>
+    </tr>
+    <tr>
+       <td>wx-upload-type</td>
+       <td></td>
+       <td></td>
+       <td></td>
+    </tr>
 </table>
