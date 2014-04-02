@@ -121,9 +121,9 @@ back：返回上一页
        <td>可选</td>
     </tr>
     <tr>
-       <td colspan="4">1、	在页面任何位置加入id为wx-validator-输入框name属性-规则 的元素，例如：<span id=” wx-validator-email- required”>请填写电子邮箱地址</span>
-2、	在元素中写错误信息，属性名为：wx-validator-输入框name属性-规则 例如：wx-validator-email- required=”请填写电子邮箱地址”
-3、	若不添加任何错误信息则显示默认提示（详见附表一）
+       <td colspan="4">1、	在页面任何位置加入id为wx-validator-输入框name属性-规则 的元素，例如：&lt;span id=” wx-validator-email- required”&gt;请填写电子邮箱地址&lt;/span&gt;<br>
+2、	在元素中写错误信息，属性名为：wx-validator-输入框name属性-规则 例如：wx-validator-email- required=”请填写电子邮箱地址”<br>
+3、	若不添加任何错误信息则显示默认提示（详见附表一）<br>
 4、	如果需要验证又不想有提示请添加wx-validator-notip
 </td>
 
