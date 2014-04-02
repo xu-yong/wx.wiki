@@ -45,9 +45,10 @@ back：返回上一页
     </tr>
 </table>
 
+### Submit按钮
 <table>
     <tr>
-       <td>Submit按钮</td>
+       <td></td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
@@ -90,9 +91,10 @@ back：返回上一页
     </tr>
 </table>
 
+### Input、Textare验证属性
 <table>
     <tr>
-       <td>Input、Textare验证属性</td>
+       <td></td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
@@ -131,9 +133,10 @@ back：返回上一页
     </tr>
 </table>
 
+### select验证属性
 <table>
     <tr>
-       <td>select验证属性</td>
+       <td></td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
