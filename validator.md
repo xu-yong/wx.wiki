@@ -65,6 +65,12 @@ back：返回上一页
        <td></td>
        <td>可选</td>
     </tr>
+    <tr>
+       <td>wx-validator-get-error</td>
+       <td>当点击提交按钮时，显示未通过元素的错误信息</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
 </table>
 
 ### Input、Textare、select通用属性
@@ -125,10 +131,25 @@ back：返回上一页
        <td>可选</td>
     </tr>
     <tr>
-       <td colspan="4">1、	在页面任何位置加入id为wx-validator-输入框name属性-规则 的元素，例如：&lt;span id=” wx-validator-email- required”&gt;请填写电子邮箱地址&lt;/span&gt;<br>
-2、	在元素中写错误信息，属性名为：wx-validator-输入框name属性-规则 例如：wx-validator-email- required=”请填写电子邮箱地址”<br>
-3、	若不添加任何错误信息则显示默认提示（详见附表一）<br>
-4、	如果需要验证又不想有提示请添加wx-validator-notip
+       <td>wx-validator-left-show</td>
+       <td>显示剩余字数</td>
+       <td></td>
+       <td>此选项值为总数</td>
+    </tr>
+    <tr>
+       <td>wx-validator-left-mode</td>
+       <td>剩余字数计算方式</td>
+       <td>normal</td>
+       <td>分为normal和byte两种，byte为一个汉字占两个字符</td>
+    </tr>
+    <tr>
+       <td colspan="4">
+1、在页面任何位置加入id为wx-validator-输入框name属性-规则 的元素，例如：&lt;span id=” wx-validator-email- required”&gt;请填写电子邮箱地址&lt;/span&gt;<br>
+2、在元素中写错误信息，属性名为：wx-validator-输入框name属性-规则 例如：wx-validator-email- required=”请填写电子邮箱地址”<br>
+3、若不添加任何错误信息则显示默认提示（详见附表一）<br>
+4、如果需要验证又不想有提示请添加wx-validator-notip<br>
+5、wx-validator-输入框name属性-success 当输入框的所有验证规则都通过后，显示以此名称为id的元素<br>
+6、wx-validator-输入框name属性-error 很多时候一个input可能会有很多验证规则，但又不需要每种验证的错误都显示就可以用此属性。
 </td>
 
     </tr>
