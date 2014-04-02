@@ -2,6 +2,7 @@
 支持三种上传方式，html5、flash和iframe
 
 ***
+1、当检测到input有wx-upload属性时将自动下载wx.upload.js文件。
 1、将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
 2、其中检测类型和大小不支持传统方式。<br>
 3、此控件采用AOP方式编写，共提供三个可调用的全局方法<br>
