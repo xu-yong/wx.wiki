@@ -37,7 +37,7 @@
     <tr>
        <td>wx-upload-mult</td>
        <td>多文件上传</td>
-       <td></td>
+       <td>flash</td>
        <td>不支持IE9以下浏览器，如需检查请添加flash属性</td>
     </tr>
     <tr>
@@ -51,9 +51,9 @@
        <td>根据指定值显示</td>
        <td></td>
        <td>例如，有个id为avatar的img元素
-            `<img id="avatar"/>`<br>
-            服务返回的数据`{imgUrl:"http://imgurl"}`<br>
-            `wx-upload-set="avatar=imgUrl";//将imgUrl付值于id为avatar的img`
+            <img id="avatar"/><br>
+            服务返回的数据`{imgUrl:"http://imgurl"}<br>
+            wx-upload-set="avatar=imgUrl";//将imgUrl付值于id为avatar的img
 </td>
     </tr>
     <tr>
@@ -62,9 +62,9 @@
        <td></td>
        <td>
            例如，有个name为avatar的input元素
-            `<input name="avatar"/>`<br>
-            服务返回的数据`{imgUrl:"http://imgurl"}`<br>
-            wx-upload-assign="avatar=imgUrl";//将imgUrl付值于name为avatar的input元素,如果无此元素则创建一个新的`
+            <input name="avatar"/><br>
+            服务返回的数据`{imgUrl:"http://imgurl"}<br>
+            wx-upload-assign="avatar=imgUrl";//将imgUrl付值于name为avatar的input元素,如果无此元素则创建一个新的
         </td>
     </tr>
 </table>
