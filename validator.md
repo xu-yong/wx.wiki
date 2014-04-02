@@ -42,16 +42,4 @@ back：返回上一页
        <td></td>
        <td>可选</td>
     </tr>
-    <tr>
-       <td></td>
-       <td></td>
-       <td></td>
-       <td></td>
-    </tr>
-    <tr>
-       <td></td>
-       <td></td>
-       <td></td>
-       <td></td>
-    </tr>
 </table>
