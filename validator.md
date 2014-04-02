@@ -155,3 +155,7 @@ back：返回上一页
 </td>
     </tr>
 </table>
+
+### checkbox验证属性
+1、在页面任何位置加入id为wx-validator-复选框name-nocheck 的元素，例如：&lt;span id=” wx-validator-remember- nocheck”&gt;请记住我&lt;/span&gt;<br>
+2、在元素中写错误信息，属性名为：wx-validator-复选框name-nocheck 例如：wx-validator- remember - nocheck =” 请记住我”
