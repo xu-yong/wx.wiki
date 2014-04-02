@@ -67,9 +67,10 @@ back：返回上一页
     </tr>
 </table>
 
+### Input、Textare、select通用属性
 <table>
     <tr>
-       <td>Input、Textare、select通用属性</td>
+       <td></td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
