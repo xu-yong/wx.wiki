@@ -5,4 +5,7 @@
    * @param   {Function} 显示回调方法，将传入时分秒等信息
    * @param   {Function} 倒计时结束的回调方法
 
-`wx.countDown(3000,0,function(day,hour,minute,second){},function(index){});`
+```wx.countDown(3000,0,function(day,hour,minute,second){
+      },
+      function(index){
+   });`
