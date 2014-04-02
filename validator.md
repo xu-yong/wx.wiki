@@ -43,3 +43,24 @@ back：返回上一页
        <td>可选</td>
     </tr>
 </table>
+
+<table>
+    <tr>
+       <td>Submit按钮相关</td>
+       <td>描述</td>
+       <td>默认</td>
+       <td>备注</td>
+    </tr>
+    <tr>
+       <td>wx-validator-submit-error</td>
+       <td>当检测到有此id的元素或有此行内属性，并且表单验证未通过时将被显示</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td>wx-validator-submit-confirm</td>
+       <td>在所有验证通过后弹出此属性的confirm框，点确定后继续提交表单</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+</table>
