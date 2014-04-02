@@ -129,3 +129,24 @@ back：返回上一页
 
     </tr>
 </table>
+
+<table>
+    <tr>
+       <td>select验证属性</td>
+       <td>描述</td>
+       <td>默认</td>
+       <td>备注</td>
+    </tr>
+    <tr>
+       <td>wx-validator-error-value</td>
+       <td>Option的错误值，会在失去焦点的时候验证</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td colspan="4">错误提示
+1、 在页面任何位置加入id为wx-validator-选项name属性-error 的元素，例如：&lt;span id=” wx-validator-city- error”&gt;请选择城市 &lt;/span&gt;<br>
+2、在元素中写错误信息，属性名为：wx-validator选项name属性- error 例如：wx-validator- city - error =” 请选择城市”
+</td>
+    </tr>
+</table>
