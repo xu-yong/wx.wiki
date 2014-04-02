@@ -88,3 +88,44 @@ back：返回上一页
        <td colspan="4" >注意：仅支持行内错误提示方式</td>
     </tr>
 </table>
+
+<table>
+    <tr>
+       <td>Input、Textare验证属性</td>
+       <td>描述</td>
+       <td>默认</td>
+       <td>备注</td>
+    </tr>
+    <tr>
+       <td>wx-validator-rule</td>
+       <td>验证规则，如不填写此元素不在验证范围，多属性以“|”隔开</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td>wx-validator-param</td>
+       <td>验证规则参数，多属性以“|”隔开，注意：要和规则保持顺序一致</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td>wx-validator-placeholder</td>
+       <td>框内提示（目的是支持ie6）</td>
+       <td></td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td>wx-validator-event-type</td>
+       <td>事件类型</td>
+       <td>blur</td>
+       <td>可选</td>
+    </tr>
+    <tr>
+       <td colspan="4">1、	在页面任何位置加入id为wx-validator-输入框name属性-规则 的元素，例如：<span id=” wx-validator-email- required”>请填写电子邮箱地址</span>
+2、	在元素中写错误信息，属性名为：wx-validator-输入框name属性-规则 例如：wx-validator-email- required=”请填写电子邮箱地址”
+3、	若不添加任何错误信息则显示默认提示（详见附表一）
+4、	如果需要验证又不想有提示请添加wx-validator-notip
+</td>
+
+    </tr>
+</table>
