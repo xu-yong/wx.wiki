@@ -35,7 +35,7 @@
     </tr>
     <tr>
        <td>wx-validator-ajax- action</td>
-       <td width="400px">表单提交后的预设动作，根据返回数据自动弹框，如返回的数据是：{status:1,info:”提交成功”}，则弹出alert并显示”提交成功”字样，点击确定有两种预设动作。<br>
+       <td width="400px">表单提交后的预设动作，根据返回数据自动弹框，如返回的数据是：{status:1,info:”提交成功”}，则弹出alert并显示”提交成功”字样，点击确定有三种预设动作。<br>
 reload：更新 <br>
 jump:跳转（根据返回data中的jump值跳转）<br>
 back：返回上一页
