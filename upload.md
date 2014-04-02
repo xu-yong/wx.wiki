@@ -3,7 +3,9 @@
 
 ***
 将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
-其中检测类型和大小不支持传统方式
+其中检测类型和大小不支持传统方式。<br>
+`<input name="avatar" type="file">`<br>
+检测到window下avatar_before方法，则在提交前调用此方法，传入此input的设置选项和当前input
 <table>
     <tr>
        <td width="150px">属性名</td>
