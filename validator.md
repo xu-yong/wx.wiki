@@ -165,10 +165,10 @@ back：返回上一页
 2、当使用ajax提交数据时，可window下定义和form name一样名字的函数，例如：<br>
 `<form wx-validator wx-validator-ajax name="abc"  action="url"></form>`<br>
 `<script>`<br>
-`function abc_before($form){}  //当所有验证通过后在ajax发送前调用此方法，要求有bool类型的返回值，如果为false则阻挡请求发送`<br>
-`function abc(data){}  //data为返回的数据`<br>
+`  function abc_before($form){}  //当所有验证通过后在ajax发送前调用此方法，要求有bool类型的返回值，如果为false则阻挡请求发送`<br>
+`  function abc(data){}  //data为返回的数据`<br>
 `</script>`<br>
-3、通过调用wx.validator.addNewRule为表单添加新验证方法，例如：
-wx.validator.addNewRule = function(ruleName,errorMessage,fn){} 
-// ruleName验证规则名称 // errorMessage 默认错误提示信息  //fn 验证方法，传入value和param<br>
-4、设置当前页面所有规则的默认提示，例如：wx.validator.config.required = “必填”
+3、通过调用wx.validator.addNewRule为表单添加新验证方法，例如：<br>
+`wx.validator.addNewRule = function(ruleName,errorMessage,fn){} // ruleName验证规则名称 // errorMessage 默认错误提示信息  //fn 验证方法，传入value和param`<br>
+4、设置当前页面所有规则的默认提示，例如：<br>
+`wx.validator.config.required = “必填”`
