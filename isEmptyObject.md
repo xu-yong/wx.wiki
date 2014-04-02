@@ -3,5 +3,7 @@
    * @param   {Object}  要检测的对象
    * @return  {Boolean} 是否为空对象
 
-`var o = {};`
-`wx.isEmptyObject(o);// true`
+```
+var o = {};
+wx.isEmptyObject(o);// true
+```
