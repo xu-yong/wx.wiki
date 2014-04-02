@@ -85,6 +85,6 @@ back：返回上一页
        <td>可选</td>
     </tr>
     <tr>
-       <td colspan="3" ><span style="color:red">注意：仅支持行内错误提示方式</span></td>
+       <td colspan="4" >注意：仅支持行内错误提示方式</td>
     </tr>
 </table>
