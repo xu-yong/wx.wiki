@@ -163,7 +163,7 @@ back：返回上一页
 ### 注意事项
 1、通过wx.validator.config. validatorPrefix设置当前页面所有表单的验证前缀<br>
 2、当使用ajax提交数据时，可window下定义和form name一样名字的函数，例如：<br>
-&lt;form wx-validator wx-validator-ajax name="abc"  action="url"&gt;&lt;/form&gt;
+`<form wx-validator wx-validator-ajax name="abc"  action="url"></form>`<br>
 `<script>`<br>
 `function abc_before($form){}  //当所有验证通过后在ajax发送前调用此方法，要求有bool类型的返回值，如果为false则阻挡请求发送`<br>
 `function abc(data){}  //data为返回的数据`<br>
