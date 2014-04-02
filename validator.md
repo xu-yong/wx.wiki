@@ -169,6 +169,7 @@ back：返回上一页
 `  function abc(data){}  //data为返回的数据`<br>
 `</script>`<br>
 3、通过调用wx.validator.addNewRule为表单添加新验证方法，例如：<br>
-`wx.validator.addNewRule = function(ruleName,errorMessage,fn){} // ruleName验证规则名称 // errorMessage 默认错误提示信息  //fn 验证方法，传入value和param`<br>
+`// ruleName验证规则名称 // errorMessage 默认错误提示信息  //fn 验证方法，传入value和param`<br>
+`wx.validator.addNewRule = function(ruleName,errorMessage,fn){} `<br>
 4、设置当前页面所有规则的默认提示，例如：<br>
 `wx.validator.config.required = “必填”`
