@@ -5,7 +5,7 @@
 
 <table>
     <tr>
-       <td>属性名</td>
+       <td width="150px">属性名</td>
        <td>描述</td>
        <td>默认</td>
        <td>备注</td>
