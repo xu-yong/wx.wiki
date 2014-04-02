@@ -165,7 +165,7 @@ back：返回上一页
 2、当使用ajax提交数据时，可window下定义和form name一样名字的函数，例如：<br>
 `<form wx-validator wx-validator-ajax name="abc"  action="url"></form>`<br>
 `<script>`<br>
-`  function abc_before($form){}  //当所有验证通过后在ajax发送前调用此方法，要求有bool类型的返回值，如果为false则阻挡请求发送`<br>
+`  function abc_before($form,$target){}  //当所有验证通过后在ajax发送前调用此方法，要求有bool类型的返回值，如果为false则阻挡请求发送`<br>
 `  function abc(data){}  //data为返回的数据`<br>
 `</script>`<br>
 3、通过调用wx.validator.addNewRule为表单添加新验证方法，例如：<br>
@@ -173,3 +173,112 @@ back：返回上一页
 `wx.validator.addNewRule = function(ruleName,errorMessage,fn){} `<br>
 4、设置当前页面所有规则的默认提示，例如：<br>
 `wx.validator.config.required = “必填”`
+
+### 附表一
+<table>
+    <tr>
+       <td>规则</td>
+       <td>默认提示语</td>
+       <td>备注</td>
+    </tr>
+    <tr>
+       <td>required</td>
+       <td>不能为空</td>
+       <td>必填</td>
+    </tr>
+    <tr>
+       <td>email</td>
+       <td>请填写正确的电子邮箱</td>
+       <td>电子邮件</td>
+    </tr>
+    <tr>
+       <td>mobile</td>
+       <td>请填写正确的手机号码</td>
+       <td>手机号码</td>
+    </tr>
+    <tr>
+       <td>telphone</td>
+       <td>请填写正确的固定电话</td>
+       <td>固定电话</td>
+    </tr>
+    <tr>
+       <td>range</td>
+       <td>请输入区间在@的数字或字母</td>
+       <td>数字范围</td>
+    </tr>
+    <tr>
+       <td>min</td>
+       <td>请输入不小于@的数字或字母</td>
+       <td>最小数字</td>
+    </tr>
+    <tr>
+       <td>max</td>
+       <td>请输入不大于@的数字或字母</td>
+       <td>最大数字</td>
+    </tr>
+    <tr>
+       <td>rangeEqual</td>
+       <td>请输入@位的数字或字母</td>
+       <td>位数相等</td>
+    </tr>
+    <tr>
+       <td>rangelength</td>
+       <td>请输入@位的数字或字母</td>
+       <td>位数区间，写法2-8</td>
+    </tr>
+    <tr>
+       <td>minLength</td>
+       <td>请输入不小于@位的数字或字母</td>
+       <td>最小长度</td>
+    </tr>
+    <tr>
+       <td>maxLength</td>
+       <td>请输入不大于@位的数字或字母</td>
+       <td>最大长度</td>
+    </tr>
+    <tr>
+       <td>byteRangeEqual</td>
+       <td>请输入@位的数字或字母</td>
+       <td>一个汉字按2个长度处理</td>
+    </tr>
+    <tr>
+       <td>byteRangeLength</td>
+       <td>请输入@位的数字或字母</td>
+       <td>一个汉字按2个长度处理</td>
+    </tr>
+    <tr>
+       <td>byteMinLength</td>
+       <td>请输入不小于@位的数字或字母</td>
+       <td>一个汉字按2个长度处理</td>
+    </tr>
+    <tr>
+       <td>byteMaxLength</td>
+       <td>请输入不大于@位的数字或字母</td>
+       <td>一个汉字按2个长度处理</td>
+    </tr>    
+    <tr>
+       <td>equalTo</td>
+       <td>请保持所填写的内容一致</td>
+       <td>与某元素值相等，参数为比较元素的name值</td>
+    </tr>
+    <tr>
+       <td>digits</td>
+       <td>填写数字</td>
+       <td>纯自然数</td>
+    </tr>
+    <tr>
+       <td>post</td>
+       <td>请填写正确的邮编号码</td>
+       <td>邮编</td>
+    </tr>
+    <tr>
+       <td>noSymbol</td>
+       <td>不能有符号</td>
+       <td>无符号</td>
+    </tr>
+    <tr>
+       <td>url</td>
+       <td>使用正确格式，如http://www.website.com</td>
+       <td>url地址</td>
+    </tr>
+</table>
