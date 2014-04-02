@@ -7,10 +7,10 @@
 
 ```
 wx.countDown(3000,
-             0,
-             function(day,hour,minute,second){
-             },
-             function(index){
-             }
+  0,
+  function(day,hour,minute,second){
+  },
+  function(index){
+  }
 );
 ```
