@@ -2,7 +2,8 @@
 支持三种上传方式，html5、flash和iframe
 
 ***
-
+将会首先判断当前浏览器是否支持html5，支持则使用html5方式发送，不支持则用传统方式发送此时，如果指定wx-upload-flash则用flash方式发送。<br>
+其中检测类型和大小不支持传统方式
 <table>
     <tr>
        <td width="150px">属性名</td>
@@ -37,7 +38,7 @@
     <tr>
        <td>wx-upload-mult</td>
        <td>多文件上传</td>
-       <td>flash</td>
+       <td>false</td>
        <td>不支持IE9以下浏览器，如需检查请添加flash属性</td>
     </tr>
     <tr>
