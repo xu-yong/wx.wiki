@@ -14,4 +14,4 @@ wx
 - 配置wx.config.js文件。
 - 把wx.js放在页面页尾。当第一次访问页面时会下载wx.config.js文件并进行相应配置，此后config会被永久缓存，除非更改wx.js中的版本号后会再次下载。
 
-更多详情，请[点击查看wiki](https://github.com/xu-yong/wx/wiki)
+更多详情，请<a href="https://github.com/xu-yong/wx/wiki">点击查看wiki</a>
