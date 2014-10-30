@@ -1,1 +1,3 @@
-Welcome to the wx wiki!
+欢迎使用wx
+
+请在右侧查询你要使用的功能
